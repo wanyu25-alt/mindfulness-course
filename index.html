@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>兒童正念教育課程</title>
+<meta name="claude:search" content="國小五、六年級兒童正念教育課程的介紹網站。先閱讀各單元共同教學原則，再點選進入五單元加上最後一節「正念同樂會」、共29節的課程架構心智圖，接著進入各單元架構與每一節的細部教案。柔和的粉彩配色與鈴聲水波圖像，像一本可以翻閱的教師手冊。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<style>
+/* VOICE everyday, calm and warm: a teacher's guide for a children's mindfulness course
+   IDEA a bound teacher's handbook: principles first, then the course map, unit chapters and lesson plan sheets
+   PICTURE the mindfulness bell: sound rings fading into silence; then the radial mind map of five units
+   COLOUR deep sage #49665C leads, the course's own five pastels mark units, warm ink #344039
+   TYPE Noto Serif TC for titles + Noto Sans TC for text
+   LAYOUT laptop: title band with bell picture beside, principles as a two-column grid; phone: title, bell, one column */
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf6,#151b19);--card:light-dark(#ffffff,#1e2624);--ink:light-dark(#344039,#e6ece8);--soft:light-dark(#5b6a62,#a9b8b0);--line:light-dark(#e3e6df,#2f3a36);--sage:light-dark(#49665c,#8fb3a5);--deep:light-dark(#49665c,#22302b);--onDeep:#f6f8f4;--todo:light-dark(#fff6df,#3a3220);--todoInk:light-dark(#7a5a12,#f0d48f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans TC","Microsoft JhengHei","PingFang TC",sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Noto Serif TC","PMingLiU",serif;line-height:1.25;margin:0;text-wrap:balance;letter-spacing:.01em}
+h1{font-size:clamp(32px,5vw,48px)}h2{font-size:clamp(24px,3vw,32px)}h3{font-size:20px}
+p{margin:0}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin:0 auto}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 20px;padding:10px max(5vw,16px);max-width:none}
+.brand{font-family:"Noto Serif TC",serif;font-weight:700;font-size:18px;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:10px}
+.brand i{width:14px;height:14px;border-radius:50%;background:var(--sage);box-shadow:0 0 0 4px color-mix(in srgb,var(--sage) 25%,transparent)}
+.nav a{display:inline-block;padding:8px 12px;border-radius:999px;text-decoration:none;font-size:15px;color:var(--soft)}
+.nav a.on{background:var(--deep);color:var(--onDeep)}
+.crumb{font-size:14px;color:var(--soft);margin-bottom:14px;display:flex;flex-wrap:wrap;gap:6px}
+.crumb a{text-decoration:none;border-bottom:1px solid var(--line)}
+.hero{background:var(--deep);color:var(--onDeep)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:32px;align-items:center}
+.hero p{color:color-mix(in srgb,var(--onDeep) 82%,transparent);max-width:34em;margin-top:16px;font-size:17px}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.facts span{border:1px solid color-mix(in srgb,var(--onDeep) 35%,transparent);border-radius:999px;padding:4px 14px;font-size:14px;white-space:nowrap}
+.bell{width:100%;max-height:340px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 22px;border-radius:999px;font-weight:700;text-decoration:none;background:var(--onDeep);color:#2f463e;margin-top:26px}
+.btn.dark{background:var(--deep);color:var(--onDeep)}
+.btn:focus-visible,a:focus-visible,label:focus-within{outline:3px solid #e0a95a;outline-offset:3px}
+.lead{color:var(--soft);max-width:44em;margin-top:10px}
+.pgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}
+.pr{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px}
+.pr.wide{grid-column:1/-1}
+.pr h3{display:flex;gap:10px;align-items:baseline}
+.pr h3 small{font-family:"Noto Sans TC",sans-serif;font-size:14px;color:var(--sage);font-weight:700;white-space:nowrap}
+.pr ul{margin:12px 0 0;padding-left:1.2em}
+.pr li{margin:6px 0}
+.pr li.open{list-style:none;margin-left:-1.2em;background:var(--todo);color:var(--todoInk);border-radius:8px;padding:6px 10px;font-size:15px}
+.pr li.open b{margin-right:6px}
+.cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:28px;padding:22px 26px;border-radius:16px;background:color-mix(in srgb,var(--sage) 14%,var(--card))}
+.cta .btn{margin:0}
+.mapbox{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:12px;margin-top:22px}
+.mapsvg{display:block;width:100%;height:auto}
+.plan p.i2{padding-left:1.4em}.plan p.i3{padding-left:2.8em}.plan p.i4{padding-left:4.2em}
+.core{margin:18px 0 8px;padding:16px 22px;border-left:5px solid #49665C;background:color-mix(in srgb,#49665C 9%,transparent);border-radius:0 14px 14px 0;font-size:19px;line-height:1.7;font-family:"Noto Serif TC",serif}
+.core small{display:block;font-family:"Noto Sans TC",sans-serif;font-size:13px;letter-spacing:.08em;opacity:.75;margin-bottom:2px}
+.mapsvg a{cursor:pointer}
+.mapsvg a:hover rect.node,.mapsvg a:focus rect.node{stroke:var(--ink);stroke-width:2}
+.mapsvg text{fill:#344039}
+.flow{display:none}
+.flow a{display:block;text-decoration:none;border-radius:14px;padding:14px 18px;color:#344039}
+.flow a+a{margin-top:22px;position:relative}
+.flow a+a::before{content:"";position:absolute;left:50%;top:-18px;height:14px;border-left:2px solid #999}
+.flow b{display:block;font-size:16px}
+.strip{display:grid;grid-template-columns:repeat(var(--n,28),minmax(0,1fr));gap:3px;margin-top:14px}
+.strip a{height:26px;border-radius:4px;display:block}
+.strip a.cur{outline:2px solid var(--ink);outline-offset:1px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--soft);margin-top:10px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.ugrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px;margin-top:24px}
+.uc{display:flex;flex-direction:column;gap:4px;text-decoration:none;border-radius:16px;padding:18px 20px;color:#344039;min-height:44px}
+.uc small{font-size:14px}
+.uc b{font-family:"Noto Serif TC",serif;font-size:20px}
+.uhead{color:#344039}
+.uhead .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:end}
+.uhead .crumb,.uhead .crumb a{color:#4c5a53}
+.uhead p{margin-top:10px;font-size:17px}
+.big{font-family:"Noto Serif TC",serif;font-size:clamp(48px,8vw,80px);line-height:1;text-align:right;white-space:nowrap}
+.big small{display:block;font-size:16px;font-family:"Noto Sans TC",sans-serif;margin-top:6px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;margin-top:22px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px 22px}
+.box h3{margin-bottom:10px}
+.box ul{margin:0;padding-left:1.2em}
+.lgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:14px;margin-top:22px}
+.lc{display:flex;flex-direction:column;gap:6px;text-decoration:none;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;min-height:44px}
+.lc:hover{border-color:var(--sage)}
+.lc .n{font-size:14px;color:var(--soft)}
+.lc b{font-family:"Noto Serif TC",serif;font-size:18px}
+.chip{display:inline-block;font-size:13px;border-radius:999px;padding:2px 10px;background:var(--todo);color:var(--todoInk);white-space:nowrap;align-self:flex-start}
+.chip.ok{background:color-mix(in srgb,var(--sage) 18%,transparent);color:var(--sage)}
+.meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin-top:22px}
+.meta div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.meta small{display:block;font-size:13px;color:var(--soft)}
+.steps{margin-top:24px;border-left:3px solid var(--line);padding-left:0;list-style:none}
+.steps>li{position:relative;padding:0 0 26px 28px}
+.steps>li::before{content:"";position:absolute;left:-9px;top:6px;width:15px;height:15px;border-radius:50%;background:var(--bg);border:3px solid var(--sage)}
+.steps>li.fixed::before{background:var(--sage)}
+.steps h3{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.steps ul{margin:10px 0 0;padding-left:1.2em}
+.steps li li{margin:4px 0}
+.todo{margin-top:10px;background:var(--todo);color:var(--todoInk);border-radius:10px;padding:10px 14px;font-size:15px}
+.check{list-style:none;padding:0;margin:12px 0 0}
+.check label{display:flex;gap:12px;align-items:flex-start;padding:8px 6px;border-radius:8px;cursor:pointer;min-height:44px}
+.check input{width:20px;height:20px;margin-top:3px;accent-color:var(--deep);flex:none}
+.pager{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;margin-top:28px}
+.pager a{flex:1 1 220px;text-decoration:none;border:1px solid var(--line);border-radius:14px;padding:12px 18px;background:var(--card);min-height:44px}
+.pager a.next{text-align:right}
+.pager small{display:block;color:var(--soft);font-size:13px}
+.by{font-size:15px!important;color:#4c5a53;margin-top:6px!important}
+.lc span:not(.n):not(.chip){font-size:15px;color:var(--soft)}
+.flow .grp{font-weight:700;margin:18px 0 -8px;font-family:"Noto Serif TC",serif}
+.flow .hubt{color:#fff;border-radius:14px;padding:12px 18px;font-weight:700;text-align:center;margin-bottom:22px}
+.flow .hubt small{display:block;font-weight:400}
+.flow small{display:block}
+.uinfo .row{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+.uinfo .row:first-child{border-top:0;padding-top:0}
+.uinfo .row b{color:var(--sage)}
+.uinfo p,.lead2 p{margin:0 0 6px}
+.extra{margin-top:16px}.extra summary,details.box summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:6px}
+.hw{margin-top:22px;border-radius:16px;padding:20px 24px;background:color-mix(in srgb,#e0a95a 18%,var(--card));border:1px solid color-mix(in srgb,#e0a95a 40%,var(--line))}
+.hw ul{margin:8px 0 0;padding-left:1.2em}.hw li{margin:4px 0}
+.jump{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px!important}
+.jump button{font:inherit;font-size:15px;min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.jump button:focus-visible{outline:3px solid #e0a95a}
+.sec{margin-top:40px;padding-top:6px;border-top:2px solid var(--line)}
+.lead2{margin-top:14px;color:var(--soft)}
+.callout{margin-top:16px;padding:14px 18px;border-radius:12px;background:color-mix(in srgb,var(--sage) 12%,var(--card));font-size:15px}
+.callout.warn{background:var(--todo);color:var(--todoInk)}
+.callout b{display:block;margin-bottom:4px}
+.plan{margin-top:16px;border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--card)}
+.pb{display:grid;grid-template-columns:minmax(0,1fr) 190px;border-top:1px solid var(--line)}
+.pb:first-child{border-top:0}
+.pc{padding:18px 22px}
+.pt{padding:18px 16px;border-left:1px solid var(--line);background:color-mix(in srgb,var(--sage) 6%,var(--card));font-size:14px}
+.pt p{margin:0 0 10px}.pt small{display:block;color:var(--soft);font-size:13px}
+.plan p{margin:0 0 8px}.plan ol,.plan ul{margin:4px 0 10px;padding-left:1.4em}.plan li{margin:3px 0}
+.plan p.lab{padding:6px 12px;border-left:4px solid;border-radius:6px;background:color-mix(in srgb,currentColor 6%,transparent)}
+.lab.lt{color:light-dark(#6b3fa0,#c9a8f0)}.lab.lr{color:light-dark(#7a4a1e,#e5b98a)}.lab.lg{color:light-dark(#1f5c99,#9cc6f2)}.lab.ls{color:light-dark(#a3302b,#f3a39d)}.lab.ld{color:light-dark(#2e6b3f,#9fd8ad)}.lab.lk{color:var(--ink)}
+.scroll{overflow-x:auto;margin:10px 0}
+.plan table,.paper table{border-collapse:collapse;width:100%;min-width:420px;font-size:15px}
+.plan td,.plan th,.paper td,.paper th{border:1px solid #b9c2bc;padding:8px 10px;vertical-align:top;text-align:left}
+.plan th,.paper th{background:color-mix(in srgb,var(--sage) 10%,transparent)}
+.paper{margin-top:14px;background:#fff;color:#2b2f2d;border:1px solid #d8dcd6;border-radius:6px;padding:clamp(16px,3vw,36px);box-shadow:0 1px 0 #d8dcd6,0 6px 0 -3px #f1f1ec,0 7px 0 -3px #d8dcd6}
+.paper p{margin:0 0 8px}.paper ul,.paper ol{padding-left:1.4em}
+.paper td:empty,.paper td:has(> p:only-child:empty){height:64px}
+.paper th{background:#f1f4ef}
+.paper table+p,.paper p+table{margin-top:10px}
+.paper > table:first-child,.paper .scroll:first-child{margin-top:0}
+.paper img,.plan img{max-width:100%;height:auto;display:block;margin:8px auto}
+.sheetimg{margin:0 0 24px}.sheetimg img{border:1px solid #d8dcd6}.sheetimg figcaption{font-size:13px;color:#5b6a62;text-align:center}
+.paper .same{background:#fff6df;color:#7a5a12;padding:8px 12px;border-radius:8px}
+@media(max-width:700px){.pb{grid-template-columns:minmax(0,1fr)}.pt{border-left:0;border-top:1px dashed var(--line);display:flex;flex-wrap:wrap;gap:4px 20px}.uinfo .row{grid-template-columns:minmax(0,1fr);gap:2px}}
+.lnav{position:sticky;top:var(--toph,57px);z-index:4;display:flex;gap:6px;margin:20px 0 0;padding:10px 0;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);overflow-x:auto}
+.lnav button{flex:none;font:inherit;font-size:15px;min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.lnav button.on{background:var(--deep);border-color:var(--deep);color:var(--onDeep)}
+.lnav button:focus-visible,#totop:focus-visible,#lb button:focus-visible,.paper img:focus-visible{outline:3px solid #e0a95a;outline-offset:2px}
+#hwsec,#plan,#sheets{scroll-margin-top:140px}
+.sheet{margin-top:22px}
+.sheet header{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin-bottom:-4px}
+.sheet header h3{font-size:19px;flex:1 1 auto}
+.sheet header small{color:var(--soft);font-size:13px;white-space:nowrap}
+.kind{font-size:13px;font-weight:700;border-radius:999px;padding:3px 12px;white-space:nowrap}
+.kind.k1{background:light-dark(#dce8f5,#2a3b52);color:light-dark(#24466d,#cfe0f5)}
+.kind.k2{background:light-dark(#fbe7c6,#4a3a1c);color:light-dark(#7a4f0e,#f5d9a3)}
+.kind.k3{background:light-dark(#e6e1ef,#3a3348);color:light-dark(#4f3f6b,#ddd2f0)}
+.paper img{cursor:zoom-in}
+#totop{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));z-index:6;min-height:44px;padding:8px 16px;border-radius:999px;border:0;background:var(--deep);color:var(--onDeep);font:inherit;font-size:15px;box-shadow:0 4px 14px rgba(0,0,0,.2);cursor:pointer}
+#lb{position:fixed;inset:0;z-index:20;background:rgba(18,22,20,.92);display:flex;flex-direction:column}
+#lb[hidden],#totop[hidden]{display:none}
+.lbbar{display:flex;align-items:center;gap:10px;padding:10px 16px;color:#f3f5f1}
+.lbbar span{flex:1;font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lbbar button{min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid #6d7a73;background:#26302c;color:#f3f5f1;font:inherit;font-size:15px;cursor:pointer}
+#lbbox{flex:1;overflow:auto;padding:0 12px 16px;-webkit-overflow-scrolling:touch}
+#lbimg{display:block;width:100%;max-width:none;margin:0 auto;background:#fff}
+@media(min-width:900px){#lbimg{max-width:1100px}#lb #lbimg[style*="200%"]{max-width:2200px}}
+.note{font-size:14px;color:var(--soft);margin-top:14px}
+footer{border-top:1px solid var(--line);color:var(--soft);font-size:14px}
+@media(max-width:760px){.hero .wrap,.pgrid,.two{grid-template-columns:minmax(0,1fr)}.bell{max-height:220px}.uhead .wrap{grid-template-columns:minmax(0,1fr)}.big{text-align:left}}
+@media(max-width:600px){.mapsvg{display:none}.flow{display:block}.mapbox{padding:16px}.strip a{height:20px}}
+@keyframes ring{from{opacity:.9;transform:scale(.35)}to{opacity:0;transform:scale(1)}}
+.bell .r{transform-origin:260px 170px;transform-box:view-box;animation:ring 4.5s ease-out infinite}
+.bell .r:nth-of-type(2){animation-delay:1.5s}.bell .r:nth-of-type(3){animation-delay:3s}
+@media(prefers-reduced-motion:reduce){.bell .r{animation:none;opacity:.35}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="#principles"><i></i>兒童正念教育課程</a>
+<nav class="nav" aria-label="主要導覽"><a href="#principles" data-nav="principles">共同教學原則</a><a href="#map" data-nav="map">課程架構</a></nav>
+</div></header>
+<main id="app"></main>
+<button type="button" id="totop" hidden aria-label="回到頂端">↑ 頂端</button>
+<div id="lb" hidden role="dialog" aria-modal="true" aria-label="圖片放大檢視"><div class="lbbar"><span id="lbcap"></span><button type="button" id="lbz">放大</button><button type="button" id="lbx">關閉 ✕</button></div><div id="lbbox"><img id="lbimg" alt=""></div></div>
+<footer class="band"><div class="wrap">兒童正念教育課程｜國小五、六年級｜<span id="foot">五單元</span>（每節40分鐘）　各節教案、學習單與回家作業依各單元教學設計者提供的原始教案整理。</div></footer>
+<script>
+{
+const CN=["","一","二","三","四","五","六","七","八","九"];
+const U=[
+{n:1,name:"大腦與注意力",mm:["大腦","與注意力"],by:"黃勁翔",line:"認識自己的大腦與注意力",keys:"認識與專注",c:"#DCE8F5",d:"#9DB9D8",hub:"#2F4A6B",
+ L:[["認識正念","生活調查、課程介紹、團體規範"],["真假警報","認識大腦與警報機制"],["慣性反應","覺察自己的反應模式"],["玩轉注意力","注意力手電筒、五感"]]},
+{n:2,name:"正念技巧、學習與體驗",mm:["正念技巧","學習與體驗"],by:"劉樺儒",line:"學習覺察當下的方法",keys:"感受與覺察",c:"#DDECE3",d:"#9CC5AD",hub:"#2E5140",
+ L:[["五感探險","一顆葡萄與我的橘子"],["呼吸錨","心跳、呼吸與呼吸錨"],["動中覺察","正念瑜珈與行走"],["身體掃描","躺下來的身體掃描"],["校園巡禮","校園五感巡禮"],["正念工具箱","呼吸錨再練習、工具統整"]]},
+{n:3,name:"情緒與壓力",mm:["情緒與壓力"],by:"陳婉瑜",line:"覺察情緒、身體與壓力",keys:"接納與陪伴",c:"#F5E3D8",d:"#DDB096",hub:"#7A4B35",theme:"情緒大飯店",
+ L:[["情緒大飯店是什麼？","單元前導、認識情緒旅客"],["心情有名字","辨認、命名情緒"],["心情有大小","情緒強度與差異"],["身體裡的情緒","身體訊號"],["壓力背包","壓力與自動反應"],["魔法瓶","停頓與沉澱"],["暫停鍵","疊杯、覺察與停頓"],["飯店經理","內在聲音、自我友善"],["飯店博覽會","經驗分享與統整"]]},
+{n:4,name:"想法與情緒",mm:["想法","與情緒"],by:"林靜宜",line:"覺察想法、接納與選擇",keys:"覺察與選擇",c:"#E9E1F2",d:"#BFA9D8",hub:"#5B456F",
+ L:[["雲朵探索","辨識事實與想法"],["想法變身","與想法拉開距離"],["怪獸拔河","不再持續對抗想法"],["想法v.s行動大作戰","辨認想法、情緒與行動"],["勇敢向前走","帶著想法，勇敢向前走"]]},
+{n:5,name:"正念溝通與我在乎的事",mm:["正念溝通","與我在乎的事"],by:"張至行",line:"人際互動、價值與行動",keys:"正念溝通與我在乎的事",c:"#F5EBCF",d:"#DCC27A",hub:"#6E5428",
+ groups:[["正念溝通",[1,2]],["價值與行動",[3,4]]],
+ L:[["好好說，好好聽","專注聆聽、簡述語意"],["好聽好說好合作","你說我畫"],["Ideal，I Deal（1）","偶像、價值探索"],["Ideal，I Deal（2）","價值實踐計畫"]]},
+{n:6,final:1,name:"正念同樂會",full:"最後一節：正念同樂會",mm:["正念同樂會"],by:"張至行",line:"統整系列正念課程的學習經驗",keys:"課程總回顧",c:"#E3EDE8",d:"#8FB3A4",hub:"#49665C",
+ L:[["正念同樂會","課程總回顧、我的正念寶藏"]]}];
+/* 單元標籤：最後一節保留原作者名稱「最後一節：正念同樂會」 */
+const UN=n=>U[n-1].final?"最後一節":`第${CN[n]}單元`;
+const LN=(n,i)=>U[n-1].final?U[n-1].full:`${UN(n)} 第${i}節｜${U[n-1].L[i-1][0]}`;
+U.forEach(u=>u.lessons=u.L.length);
+/* 合併相同名稱的連續節次成為架構圖上的一個節點 */
+const nodesOf=u=>{const out=[];u.L.forEach(([t,s],i)=>{const last=out[out.length-1];if(last&&last.t===t)last.ls.push(i+1);else out.push({t,s,ls:[i+1]})});return out};
+
+const TOTAL=U.reduce((s,u)=>s+u.lessons,0);
+/* 細部教案資料：依「單元-節次」填入，例如 "1-1"。未填的欄位會在頁面顯示「待填寫」。
+   title 節次主題｜goals 學習目標（陣列）｜practice 正念練習｜activities 主要活動（陣列）｜share 討論與分享｜kindness 慈心正念引導語｜materials 教材 */
+const PLANS={};
+const P=[
+{t:"統一課程開場：正念鈴",items:["自第一單元第一節課開始實施，首次實施時須向學生說明進行方式。","學生專注聆聽正念鈴的聲音，待鈴聲完全消失後再舉手。","不採用先舉手、鈴聲消失後再放下手的方式，以避免分散注意力及造成身體負擔。","不以睜開眼睛作為聆聽結束的訊號。","各單元皆採用相同的正念鈴開場方式，建立學生的熟悉感及安全感。"]},
+{t:"正念練習的安排",items:["正念鈴為固定開場，但不強制每節課於正念鈴結束後立即進行其他正念練習。","自第二單元開始，逐步建立學生的正念練習經驗。","後續單元可依課程內容及學生狀態，彈性安排正念練習的時間。","若課程活動中已安排正念練習，開場時不需要重複進行。","正念呼吸應著重於覺察自然呼吸，而非刻意控制呼吸頻率。","呼吸輔助工具可於初期協助學生學習，待學生理解後逐步移除。"]},
+{t:"統一課程結尾：慈心正念",items:["每節課皆以慈心正念作為結尾。","維持一致且簡單的進行形式，引導內容則依各節課程主題調整。","可先引導學生覺察當下的身體感受，再進入慈心正念。","慈心對象可包含自己、同學、家人、朋友及其他人。","以教師口語引導為主，不強制學生共同念誦固定語句。","不需要特別移動座位或重新圍圈，以避免占用過多課程時間。","曾討論加入結束詩或團體結束儀式，最終仍以簡單的慈心正念引導為主。"]},
+{t:"課程時間與活動設計",wide:1,items:["考量國小五、六年級學生實際的理解、書寫、討論及操作速度。","教師說明活動規則、學生分組及活動轉換所需的時間，皆應納入課程規劃。","避免在單節40分鐘的課程中安排過多活動。","適度保留學生討論、分享及統整學習經驗的時間。","避免學生完成許多體驗活動，卻未能理解活動背後的意義。","適度提供具體例子、選項及學習提示，協助學生思考。","教學用語應符合學生程度，避免使用過於抽象或不熟悉的詞彙。"],open:"目前尚未訂定各節課共同的活動、討論及分享時間比例。"},
+{t:"團體氛圍與師生關係",wide:1,items:["重視師生關係及團體安全感的建立。","教師可透過日常班級經營融入正念概念，使正念不僅存在於課程活動中。","讓學生有機會表達自己的感受、想法及生活經驗。","透過實際生活經驗，讓學生逐步發現正念與自身生活的關聯。"],open:"團體方式如何具體融入各單元教案，尚未形成統一做法。"}];
+const CHECK=["活動數量適合單節40分鐘，沒有安排過多活動","已把說明規則、分組及活動轉換的時間算進去","保留了學生討論、分享及統整學習經驗的時間","學生能理解活動背後的意義，而不只是完成體驗","提供了具體例子、選項或學習提示","教學用語符合五、六年級學生的程度"];
+const app=document.getElementById("app");
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const todo=(t="待填寫")=>`<span class="chip">${t}</span>`;
+const strip=(cu,cl)=>{let h="";U.forEach(u=>{for(let i=1;i<=u.lessons;i++){const cur=(u.n===cu&&(!cl||cl===i));h+=`<a href="#unit-${u.n}-lesson-${i}" class="${cur?"cur":""}" style="background:${cur||!cu?u.d:u.c}" title="${LN(u.n,i)}" aria-label="${LN(u.n,i)}"></a>`}});return `<div class="strip" style="--n:${TOTAL}">${h}</div>`};
+const legend=()=>`<div class="legend">${U.map(u=>`<span><i style="background:${u.d}"></i>${u.final?u.full:`${UN(u.n)} ${u.lessons}節`}</span>`).join("")}</div>`;
+
+function principles(){
+return `<section class="hero band"><div class="wrap">
+<div><h1>兒童正念教育課程</h1>
+<p>給國小五、六年級的正念課程。每一節課都從同一聲正念鈴開始，以慈心正念結束；中間的學習，依五個單元逐步展開，最後以「正念同樂會」統整全部學習。請先閱讀各單元共同的教學原則，再進入課程架構。</p>
+<div class="facts"><span>國小五、六年級</span><span>五單元＋最後一節同樂會</span><span>共${TOTAL}節</span><span>每節40分鐘</span></div>
+<a class="btn" href="#map">看課程架構 →</a></div>
+<svg class="bell" viewBox="0 0 520 340" role="img" aria-label="正念鈴與逐漸消散的聲波">
+<defs><linearGradient id="bg" x1="0" x2="1"><stop offset="0" stop-color="#e9c98f"/><stop offset="1" stop-color="#b9894a"/></linearGradient></defs>
+<circle class="r" cx="260" cy="170" r="160" fill="none" stroke="#f6f8f4" stroke-width="2"/>
+<circle class="r" cx="260" cy="170" r="160" fill="none" stroke="#f6f8f4" stroke-width="2"/>
+<circle class="r" cx="260" cy="170" r="160" fill="none" stroke="#f6f8f4" stroke-width="2"/>
+<ellipse cx="260" cy="262" rx="120" ry="16" fill="#2f463e"/>
+<path d="M150 236 Q150 150 260 146 Q370 150 370 236 Z" fill="url(#bg)"/>
+<path d="M150 236 Q150 150 260 146 Q200 160 188 236 Z" fill="#f3dcae" opacity=".55"/>
+<ellipse cx="260" cy="236" rx="110" ry="18" fill="#8a6230"/>
+<ellipse cx="260" cy="232" rx="96" ry="12" fill="#5e4220"/>
+<rect x="318" y="96" width="120" height="12" rx="6" fill="#d9c6a3" transform="rotate(-28 318 102)"/>
+<circle cx="322" cy="104" r="12" fill="#c7ad80"/>
+</svg>
+</div></section>
+<section class="band"><div class="wrap">
+<h2>各單元共同教學原則</h2>
+<p class="lead">以下五項原則適用於全部${TOTAL}節課，每一份教案都依此設計。標示「待討論」的項目是目前尚未形成共識的部分。</p>
+<div class="pgrid">${P.map((p,i)=>`<article class="pr${p.wide?" wide":""}"><h3><small>原則${CN[i+1]}</small>${p.t}</h3><ul>${p.items.map(x=>`<li>${x}</li>`).join("")}${p.open?`<li class="open"><b>待討論</b>${p.open}</li>`:""}</ul></article>`).join("")}</div>
+<div class="cta"><div><h3>下一步：課程架構</h3><p class="lead" style="margin-top:4px">用心智圖看五個單元的全貌，點選單元再進入各節教案。</p></div><a class="btn dark" href="#map">進入課程架構 →</a></div>
+</div></section>`}
+
+function map(){
+const cx=380,cy=250,pos=[[380,70],[640,180],[600,400],[160,400],[120,180],[380,488]];
+const nodes=U.map((u,i)=>{const [x,y]=pos[i];return u.final?`<path d="M${cx} ${cy+38} V${y-36}" stroke="${u.d}" stroke-width="6" stroke-dasharray="2 10" stroke-linecap="round" fill="none"/>`:`<path d="M${cx} ${cy} Q${(cx+x)/2} ${cy} ${x} ${y}" stroke="${u.d}" stroke-width="6" fill="none"/>`}).join("")+
+`<rect x="${cx-95}" y="${cy-38}" width="190" height="76" rx="34" fill="#49665C"/><text x="${cx}" y="${cy-5}" text-anchor="middle" style="fill:#fff" font-size="20" font-weight="700">兒童正念教育</text><text x="${cx}" y="${cy+22}" text-anchor="middle" style="fill:#fff" font-size="15">共${TOTAL}節</text>`+
+U.map((u,i)=>{const [x,y]=pos[i];
+ if(u.final)return `<a href="#unit-${u.n}-lesson-1" aria-label="${u.full}"><rect class="node" x="${x-100}" y="${y-36}" width="200" height="72" rx="36" fill="${u.c}" stroke="${u.d}" stroke-width="2" stroke-dasharray="6 5"/><text x="${x}" y="${y-8}" text-anchor="middle" font-size="14">最後一節｜統整</text><text x="${x}" y="${y+18}" text-anchor="middle" font-size="19" font-weight="700">${u.name}</text></a>`;
+ const nm=u.mm.length>1&&u.name.length>6?u.mm:[u.name];return `<a href="#unit-${u.n}" aria-label="${UN(u.n)} ${u.name}"><rect class="node" x="${x-110}" y="${y-48}" width="220" height="96" rx="16" fill="${u.c}"/>
+<text x="${x}" y="${y-20}" text-anchor="middle" font-size="14">${UN(u.n)}｜${u.lessons}節</text>${nm.length>1?`<text x="${x}" y="${y+4}" text-anchor="middle" font-size="18" font-weight="700">${nm[0]}</text><text x="${x}" y="${y+28}" text-anchor="middle" font-size="18" font-weight="700">${nm[1]}</text>`:`<text x="${x}" y="${y+6}" text-anchor="middle" font-size="19" font-weight="700">${nm[0]}</text><text x="${x}" y="${y+31}" text-anchor="middle" font-size="15">${u.keys}</text>`}</a>`}).join("");
+const href=u=>u.final?`#unit-${u.n}-lesson-1`:`#unit-${u.n}`,tag=u=>u.final?"最後一節｜統整":`${UN(u.n)}｜${u.lessons}節`;
+return `<section class="band"><div class="wrap">
+<div class="crumb"><a href="#principles">共同教學原則</a>›<span>課程架構</span></div>
+<h1>課程架構</h1>
+<blockquote class="core"><small>整體課程核心理念</small>正念可以幫助我們更踏實地活在每個當下，經驗當下正在發生的事情，並學習好好陪伴自己。</blockquote>
+<p class="lead">五個單元依序展開：從認識大腦與注意力開始，學習覺察的方法，再陪伴情緒、壓力與想法，最後走向人際互動與自己在乎的事；全部課程以「最後一節：正念同樂會」回顧與統整。點選任一單元進入單元架構。</p>
+<div class="mapbox"><svg class="mapsvg" viewBox="0 0 760 540" role="group" aria-label="課程架構心智圖">${nodes}</svg>
+<div class="flow">${U.map(u=>`<a href="${href(u)}" style="background:${u.c}"><small>${tag(u)}</small><b>${u.final?u.full:u.name}</b>${u.line}</a>`).join("")}</div></div>
+<h2 style="margin-top:36px">${TOTAL}節課的分布</h2>
+<p class="lead">每一格是一節課，點選即可直接開啟該節教案。</p>
+${strip()}${legend()}
+<div class="ugrid">${U.map(u=>`<a class="uc" href="${href(u)}" style="background:${u.c}"><small>${tag(u)}</small><b>${u.final?u.full:u.name}</b><span>${u.line}</span></a>`).join("")}</div>
+</div></section>`}
+
+function umap(u){
+const nodes=nodesOf(u),W=900,NW=270,NH=100,lx=160,rx=W-160,cx=W/2;
+const lab=nd=>nd.ls.length>1?`第${nd.ls.map(x=>CN[x]).join("、")}節`:`第${CN[nd.ls[0]]}節`;
+const box=(nd,x,y)=>`<a href="#unit-${u.n}-lesson-${nd.ls[0]}" aria-label="${lab(nd)} ${esc(nd.t)}"><rect class="node" x="${x-NW/2}" y="${y-NH/2}" width="${NW}" height="${NH}" rx="16" fill="${u.c}"/><text x="${x}" y="${y-18}" text-anchor="middle" font-size="15">${lab(nd)}</text><text x="${x}" y="${y+8}" text-anchor="middle" font-size="20" font-weight="700">${esc(nd.t)}</text><text x="${x}" y="${y+33}" text-anchor="middle" font-size="15">${esc(nd.s)}</text></a>`;
+let svg="",H,cy,flow="";
+if(u.groups){H=500;cy=H/2;const ys=[70,H-70];
+ u.groups.forEach((g,gi)=>{const x=gi?rx:lx,ex=gi?cx+110:cx-110;svg+=`<path d="M${ex} ${cy} H${x}" stroke="${u.d}" stroke-width="5"/><path d="M${x} ${ys[0]} V${ys[1]}" stroke="${u.d}" stroke-width="5"/>`;
+  g[1].forEach((l,k)=>svg+=box(nodes.find(nd=>nd.ls.includes(l)),x,ys[k]));
+  svg+=`<rect x="${x-110}" y="${cy-32}" width="220" height="64" rx="14" fill="${u.d}"/><text x="${x}" y="${cy+8}" text-anchor="middle" font-size="21" font-weight="700">${g[0]}</text>`;
+  flow+=`<p class="grp">${g[0]}</p>`+g[1].map(l=>{const nd=nodes.find(z=>z.ls.includes(l));return `<a href="#unit-${u.n}-lesson-${l}" style="background:${u.c}"><small>${lab(nd)}</small><b>${esc(nd.t)}</b>${esc(nd.s)}</a>`}).join("")});
+}else{const half=Math.ceil(nodes.length/2),rows=half;H=Math.max(rows*130+40,300);cy=H/2;
+ nodes.forEach((nd,i)=>{const left=i<half,r=left?i:i-half,cnt=left?half:nodes.length-half,y=H/2+(r-(cnt-1)/2)*130,x=left?lx:rx,ex=x+(left?NW/2:-NW/2);
+  svg+=`<path d="M${cx} ${cy} C${(cx+ex)/2} ${cy} ${ex+(left?40:-40)} ${y} ${ex} ${y}" stroke="${u.d}" stroke-width="4" fill="none"/>`;});
+ nodes.forEach((nd,i)=>{const left=i<half,r=left?i:i-half,cnt=left?half:nodes.length-half,y=H/2+(r-(cnt-1)/2)*130;svg+=box(nd,left?lx:rx,y)});
+ flow=nodes.map(nd=>`<a href="#unit-${u.n}-lesson-${nd.ls[0]}" style="background:${u.c}"><small>${lab(nd)}</small><b>${esc(nd.t)}</b>${esc(nd.s)}</a>`).join("");}
+const sub=u.theme?[u.theme,`貫穿${CN[u.lessons]}節課程`]:null,lines=sub?[u.name]:u.mm,ch=sub?120:(lines.length>1?96:70);
+svg+=`<rect x="${cx-115}" y="${cy-ch/2}" width="230" height="${ch}" rx="30" fill="${u.hub}"/>`+(sub?`<text x="${cx}" y="${cy-18}" text-anchor="middle" style="fill:#fff" font-size="23" font-weight="700">${lines[0]}</text><text x="${cx}" y="${cy+14}" text-anchor="middle" style="fill:#fff" font-size="17">${sub[0]}</text><text x="${cx}" y="${cy+40}" text-anchor="middle" style="fill:#fff" font-size="17">${sub[1]}</text>`:lines.map((t,k)=>`<text x="${cx}" y="${cy+8+(k-(lines.length-1)/2)*32}" text-anchor="middle" style="fill:#fff" font-size="24" font-weight="700">${t}</text>`).join(""));
+return `<svg class="mapsvg" viewBox="0 0 ${W} ${H}" role="group" aria-label="${UN(u.n)}小單元架構圖">${svg}</svg><div class="flow"><p class="hubt" style="background:${u.hub}">${u.name}${u.theme?`<small>${u.theme}・貫穿${CN[u.lessons]}節</small>`:""}</p>${flow}</div>`}
+
+const cache={};
+const getJSON=p=>cache[p]?Promise.resolve(cache[p]):fetch(p).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>cache[p]=j);
+const LAB=[["轉銜引導語","lt"],["活動規則預告","lr"],["教師引導語","lg"],["學習重點總結","ls"],["團體動力運用","ld"],["引導語","lg"],["教學提醒","lk"]];
+function polish(root){
+ root.querySelectorAll(".plan p,.plan li").forEach(p=>{const t=p.textContent.trim().replace(/^【/,"");const hit=LAB.find(([k])=>t.startsWith(k));if(hit&&!p.querySelector("p,li"))p.classList.add("lab",hit[1])});
+ root.querySelectorAll(".plan table,.paper table,.uinfo table").forEach(t=>{if(t.parentElement.classList.contains("scroll"))return;const w=document.createElement("div");w.className="scroll";t.replaceWith(w);w.appendChild(t)});
+ root.querySelectorAll(".paper img").forEach(i=>{i.tabIndex=0;i.setAttribute("role","button");i.title="點一下放大"});
+ root.querySelectorAll(".plan a,.paper a").forEach(a=>{a.target="_blank";a.rel="noopener"});
+}
+let spyObs=null;
+function spy(root){
+ if(spyObs)spyObs.disconnect();
+ const btns=[...root.querySelectorAll(".lnav button")],ids=btns.map(b=>b.dataset.go),secs=ids.map(i=>document.getElementById(i)).filter(Boolean);
+ const set=id=>btns.forEach(b=>b.classList.toggle("on",b.dataset.go===id));set(ids[0]);
+ if(!("IntersectionObserver" in window))return;
+ spyObs=new IntersectionObserver(es=>{const vis=secs.filter(s=>{const r=s.getBoundingClientRect();return r.top<window.innerHeight*0.45});if(vis.length)set(vis[vis.length-1].id)},{rootMargin:"0px 0px -50% 0px",threshold:[0,1]});
+ secs.forEach(s=>spyObs.observe(s));
+ window.addEventListener("scroll",spyTick,{passive:true});
+ function spyTick(){if(!document.body.contains(root)){window.removeEventListener("scroll",spyTick);return}const vis=secs.filter(s=>s.getBoundingClientRect().top<window.innerHeight*0.45);set((vis[vis.length-1]||secs[0]).id)}
+}
+const lb=document.getElementById("lb"),lbImg=document.getElementById("lbimg"),lbCap=document.getElementById("lbcap"),lbBox=document.getElementById("lbbox");
+let lbLast=null,lbZoom=1;
+function lbSet(z){lbZoom=z;lbImg.style.width=(z*100)+"%";document.getElementById("lbz").textContent=z===1?"放大":"縮小"}
+function lbOpen(img){lbLast=img;lbImg.src=img.currentSrc||img.src;lbImg.alt=img.alt||"";lbCap.textContent=img.alt&&img.alt!=="學習單附圖"?img.alt:"";lbSet(1);lb.hidden=false;document.body.style.overflow="hidden";lbBox.scrollTo(0,0);document.getElementById("lbx").focus()}
+function lbClose(){lb.hidden=true;document.body.style.overflow="";if(lbLast)lbLast.focus()}
+document.getElementById("lbx").addEventListener("click",lbClose);
+document.getElementById("lbz").addEventListener("click",()=>lbSet(lbZoom===1?2:1));
+lb.addEventListener("click",e=>{if(e.target===lb||e.target===lbBox)lbClose()});
+document.addEventListener("keydown",e=>{if(!lb.hidden){if(e.key==="Escape")lbClose();if(e.key==="+"||e.key==="=")lbSet(2);if(e.key==="-")lbSet(1)}});
+app.addEventListener("click",e=>{const im=e.target.closest(".paper img");if(im)lbOpen(im)});
+app.addEventListener("keydown",e=>{const im=e.target.closest&&e.target.closest(".paper img");if(im&&(e.key==="Enter"||e.key===" ")){e.preventDefault();lbOpen(im)}});
+const toTop=document.getElementById("totop");
+window.addEventListener("scroll",()=>{toTop.hidden=window.scrollY<700},{passive:true});
+toTop.addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));
+function unit(n){
+const u=U[n-1];let ls="";
+for(let i=1;i<=u.lessons;i++){const [t,sb]=u.L[i-1];ls+=`<a class="lc" href="#unit-${n}-lesson-${i}"><span class="n">第${CN[i]}節・40分鐘</span><b>${esc(t)}</b><span>${esc(sb)}</span><span class="chip ok">教案・學習單・回家作業</span></a>`}
+const prev=U[n-2],next=U[n];
+getJSON(`lessons/u${n}.json`).then(d=>{const el=document.getElementById("uinfo");if(!el)return;
+ el.innerHTML=d.info.filter(([k])=>!["單元名稱","教學設計者"].includes(k)).map(([k,v])=>`<div class="row"><b>${esc(k)}</b><div>${v}</div></div>`).join("")+(d.extra?`<details class="extra"><summary>教師帶領參考（附件二）</summary><div class="paper">${d.extra.join("")}</div></details>`:"");polish(el)}).catch(()=>{const el=document.getElementById("uinfo");if(el)el.innerHTML='<p class="note">單元教案資訊暫時無法載入，請重新整理頁面。</p>'});
+return `<section class="uhead band" style="background:${u.c}"><div class="wrap">
+<div><div class="crumb"><a href="#principles">共同教學原則</a>›<a href="#map">課程架構</a>›<span>${UN(n)}</span></div>
+<h1>${u.final?u.full:`${UN(n)}｜${u.name}`}</h1><p>${u.line}</p><p class="by">教學設計者：${u.by}｜共${u.lessons}節</p></div>
+<div class="big">${u.lessons}<small>節課・共${u.lessons*40}分鐘</small></div></div></section>
+<section class="band"><div class="wrap">
+<h2>小單元架構圖</h2>
+<p class="lead">${u.theme?`以「${u.theme}」作為情境主軸，貫穿${CN[u.lessons]}節課程。`:u.groups?`本單元分為「${u.groups.map(g=>g[0]).join("」與「")}」兩個部分。`:""}點選任一節，進入該節的教案、學習單與回家作業。</p>
+<div class="mapbox">${umap(u)}</div>
+<p class="lead" style="margin-top:26px">本單元在整體課程中的位置</p>${strip(n)}
+<h2 style="margin-top:34px">單元教案資訊</h2>
+<div class="uinfo box" id="uinfo"><p class="note">載入中…</p></div>
+<h2 style="margin-top:34px">各節教案</h2>
+<div class="lgrid">${ls}</div>
+<nav class="pager">${prev?`<a href="#unit-${prev.n}"><small>上一單元</small>${UN(prev.n)}｜${prev.name}</a>`:`<a href="#map"><small>返回</small>課程架構</a>`}${next?`<a class="next" href="#unit-${next.n}"><small>下一單元</small>${UN(next.n)}｜${next.name}</a>`:`<a class="next" href="#map"><small>返回</small>課程架構</a>`}</nav>
+</div></section>`}
+
+function lessonBody(n,l,d,info){
+const key=`mf-check-${n}-${l}`;let saved=[];try{saved=JSON.parse(localStorage.getItem(key)||"[]")}catch(e){}
+const grade=(info.info.find(([k])=>k==="適用年級")||[])[1]||"國小五年級";
+const res=[...new Set(d.blocks.flatMap(b=>(b.res||"").split(/[、\s]+/)).filter(x=>x&&x!=="【】"))];
+const cs=d.cards||[];const KC={"課堂學習單":"k1","回家作業":"k2","教材・附件":"k3"};
+return `<div class="meta"><div><small>對象</small>${grade.replace(/<[^>]+>/g,"")}</div><div><small>時間</small>${d.joint?"兩節連堂，共80分鐘":"40分鐘"}</div><div><small>教學資源</small>${res.length?esc(res.join("、")):"見教學流程"}</div>${d.focus?`<div><small>對應目標</small>${esc(d.focus)}</div>`:""}</div>
+${d.joint?`<p class="callout">${esc(d.joint)}</p>`:""}${d.missing?`<p class="callout warn">${esc(d.missing)}</p>`:""}
+<nav class="lnav" aria-label="本節內容"><button type="button" data-go="hwsec">回家作業</button><button type="button" data-go="plan">教學流程</button><button type="button" data-go="sheets">學習單${cs.length?`（${cs.length}）`:""}</button></nav>
+<div class="hw" id="hwsec"><h3>本節回家作業</h3>${d.hw.length?`<ul>${d.hw.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:`<p>原始教案未列出本節的回家作業內容。</p>`}</div>
+${d.goals&&d.goals.length?`<div class="uinfo box">${d.goals.map(([k,v])=>`<div class="row"><b>本節${esc(k)}</b><div>${v}</div></div>`).join("")}</div>`:""}
+<h2 id="plan" class="sec">教學流程</h2>
+${d.lead?`<div class="lead2">${d.lead}</div>`:""}
+<div class="plan">${d.blocks.map(b=>`<div class="pb"><div class="pc">${b.html||'<p class="note">（原始教案此欄空白）</p>'}</div>${b.time||b.res?`<aside class="pt">${b.time?`<p><small>時間</small>${esc(b.time)}</p>`:""}${b.res&&b.res!=="【】"?`<p><small>教學資源</small>${esc(b.res)}</p>`:""}</aside>`:""}</div>`).join("")}</div>
+${d.roles?`<h3 style="margin-top:20px">情境演練角色</h3><div class="plan"><div class="pb"><div class="pc">${d.roles}</div></div></div>`:""}
+${d.tip?`<div class="callout"><b>教學提醒</b>${d.tip}</div>`:""}
+<h2 id="sheets" class="sec">學習單與回家作業</h2>
+${cs.length?`<p class="note">本節共 ${cs.length} 份：${Object.keys(KC).map(k=>[k,cs.filter(c=>c.kind===k).length]).filter(x=>x[1]).map(x=>`${x[0]} ${x[1]} 份`).join("、")}。點圖片可以放大。</p>${cs.map((c,i)=>`<article class="sheet"><header><span class="kind ${KC[c.kind]||"k1"}">${esc(c.kind)}</span><h3>${esc(c.title)}</h3><small>${i+1} / ${cs.length}</small></header><div class="paper">${c.html}</div></article>`).join("")}`:`<p class="callout">原始教案檔中沒有附上本節的學習單。${d.hw.length?"回家作業請見上方說明。":""}</p>`}
+<details class="box" style="margin-top:28px"><summary><b>備課檢核</b>（依「課程時間與活動設計」原則）</summary><p class="note">勾選結果只存在這台裝置的瀏覽器中。</p>
+<ul class="check">${CHECK.map((c,i)=>`<li><label><input type="checkbox" id="ck-${n}-${l}-${i}" data-i="${i}" ${saved.includes(i)?"checked":""}><span>${c}</span></label></li>`).join("")}</ul></details>`}
+
+function lesson(n,l){
+const u=U[n-1];
+let pv,nx;if(l>1)pv=[n,l-1];else if(n>1)pv=[n-1,U[n-2].lessons];if(l<u.lessons)nx=[n,l+1];else if(n<U.length)nx=[n+1,1];
+const lk=x=>`#unit-${x[0]}-lesson-${x[1]}`,lb=x=>LN(x[0],x[1]);
+Promise.all([getJSON(`lessons/u${n}-l${l}.json`),getJSON(`lessons/u${n}.json`)]).then(([d,info])=>{const el=document.getElementById("lbody");if(!el||el.dataset.k!==`${n}-${l}`)return;
+ const h=document.getElementById("ltitle");if(h)h.textContent=u.final?u.full:`第${CN[l]}節｜${d.title}`;
+ el.innerHTML=lessonBody(n,l,d,info);polish(el);spy(el)}).catch(()=>{const el=document.getElementById("lbody");if(el)el.innerHTML='<p class="callout warn">本節教案暫時無法載入，請重新整理頁面。</p>'});
+return `<section class="uhead band" style="background:${u.c}"><div class="wrap">
+<div><div class="crumb"><a href="#principles">共同教學原則</a>›<a href="#map">課程架構</a>›<a href="#unit-${n}">${UN(n)}</a>›<span>第${l}節</span></div>
+<h1 id="ltitle">${u.final?u.full:`第${CN[l]}節｜${esc(u.L[l-1][0])}`}</h1><p>${esc(u.L[l-1][1])}</p><p class="by">${u.final?"課程統整":`${UN(n)}｜${u.name}`}　·　教學設計者：${u.by}</p></div>
+<div class="big">${l}<small>/ ${u.lessons} 節</small></div></div></section>
+<section class="band"><div class="wrap">
+${strip(n,l)}
+<div id="lbody" data-k="${n}-${l}"><p class="note">教案載入中…</p></div>
+<nav class="pager">${pv?`<a href="${lk(pv)}"><small>上一節</small>${lb(pv)}</a>`:`<a href="#unit-${n}"><small>返回</small>單元架構</a>`}${nx?`<a class="next" href="${lk(nx)}"><small>下一節</small>${lb(nx)}</a>`:`<a class="next" href="#map"><small>返回</small>課程架構</a>`}</nav>
+</div></section>`}
+
+function route(){
+const h=location.hash.slice(1);let m,html,nav="principles",title="兒童正念教育課程";
+if(h==="map"){html=map();nav="map";title="課程架構｜兒童正念教育"}
+else if((m=h.match(/^unit-(\d)-lesson-(\d+)$/))&&U[m[1]-1]&&+m[2]>=1&&+m[2]<=U[m[1]-1].lessons){html=lesson(+m[1],+m[2]);nav="map";title=`${U[m[1]-1].L[m[2]-1][0]}｜兒童正念教育`}
+else if((m=h.match(/^unit-(\d)$/))&&U[m[1]-1]){html=unit(+m[1]);nav="map";title=`${UN(m[1])}｜兒童正念教育`}
+else html=principles();
+app.innerHTML=html;document.title=title;
+document.querySelectorAll("[data-nav]").forEach(a=>a.classList.toggle("on",a.dataset.nav===nav));
+window.scrollTo(0,0);
+}
+app.addEventListener("change",e=>{const t=e.target;if(t.type!=="checkbox")return;const [,n,l]=t.id.split("-");const all=[...app.querySelectorAll(".check input")].filter(x=>x.checked).map(x=>+x.dataset.i);try{localStorage.setItem(`mf-check-${n}-${l}`,JSON.stringify(all))}catch(err){}});
+app.addEventListener("click",e=>{const b=e.target.closest("[data-go]");if(b){const t=document.getElementById(b.dataset.go);if(t){const off=(document.querySelector(".top")?.offsetHeight||0)+(document.querySelector(".lnav")?.offsetHeight||0)+12;window.scrollTo({top:t.getBoundingClientRect().top+window.scrollY-off,behavior:"smooth"})}}});
+{const tp=document.querySelector(".top");const st=()=>document.documentElement.style.setProperty("--toph",tp.offsetHeight+"px");st();window.addEventListener("resize",st)}
+{const f=document.getElementById("foot");if(f)f.textContent=`五單元＋最後一節・共${TOTAL}節`}
+window.addEventListener("hashchange",route);
+route();
+}
+</script>
+</body>
+</html>
