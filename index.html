@@ -50,8 +50,6 @@ a{color:inherit}
 .pr h3 small{font-family:"Noto Sans TC",sans-serif;font-size:14px;color:var(--sage);font-weight:700;white-space:nowrap}
 .pr ul{margin:12px 0 0;padding-left:1.2em}
 .pr li{margin:6px 0}
-.pr li.open{list-style:none;margin-left:-1.2em;background:var(--todo);color:var(--todoInk);border-radius:8px;padding:6px 10px;font-size:15px}
-.pr li.open b{margin-right:6px}
 .cta{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;margin-top:28px;padding:22px 26px;border-radius:16px;background:color-mix(in srgb,var(--sage) 14%,var(--card))}
 .cta .btn{margin:0}
 .mapbox{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:12px;margin-top:22px}
@@ -229,8 +227,8 @@ const P=[
 {t:"統一課程開場：正念鈴",items:["自第一單元第一節課開始實施，首次實施時須向學生說明進行方式。","學生專注聆聽正念鈴的聲音，待鈴聲完全消失後再舉手。","不採用先舉手、鈴聲消失後再放下手的方式，以避免分散注意力及造成身體負擔。","不以睜開眼睛作為聆聽結束的訊號。","各單元皆採用相同的正念鈴開場方式，建立學生的熟悉感及安全感。"]},
 {t:"正念練習的安排",items:["正念鈴為固定開場，但不強制每節課於正念鈴結束後立即進行其他正念練習。","自第二單元開始，逐步建立學生的正念練習經驗。","後續單元可依課程內容及學生狀態，彈性安排正念練習的時間。","若課程活動中已安排正念練習，開場時不需要重複進行。","正念呼吸應著重於覺察自然呼吸，而非刻意控制呼吸頻率。","呼吸輔助工具可於初期協助學生學習，待學生理解後逐步移除。"]},
 {t:"統一課程結尾：慈心正念",items:["每節課皆以慈心正念作為結尾。","維持一致且簡單的進行形式，引導內容則依各節課程主題調整。","可先引導學生覺察當下的身體感受，再進入慈心正念。","慈心對象可包含自己、同學、家人、朋友及其他人。","以教師口語引導為主，不強制學生共同念誦固定語句。","不需要特別移動座位或重新圍圈，以避免占用過多課程時間。","曾討論加入結束詩或團體結束儀式，最終仍以簡單的慈心正念引導為主。"]},
-{t:"課程時間與活動設計",wide:1,items:["考量國小五、六年級學生實際的理解、書寫、討論及操作速度。","教師說明活動規則、學生分組及活動轉換所需的時間，皆應納入課程規劃。","避免在單節40分鐘的課程中安排過多活動。","適度保留學生討論、分享及統整學習經驗的時間。","避免學生完成許多體驗活動，卻未能理解活動背後的意義。","適度提供具體例子、選項及學習提示，協助學生思考。","教學用語應符合學生程度，避免使用過於抽象或不熟悉的詞彙。"],open:"目前尚未訂定各節課共同的活動、討論及分享時間比例。"},
-{t:"團體氛圍與師生關係",wide:1,items:["重視師生關係及團體安全感的建立。","教師可透過日常班級經營融入正念概念，使正念不僅存在於課程活動中。","讓學生有機會表達自己的感受、想法及生活經驗。","透過實際生活經驗，讓學生逐步發現正念與自身生活的關聯。"],open:"團體方式如何具體融入各單元教案，尚未形成統一做法。"}];
+{t:"課程時間與活動設計",wide:1,items:["考量國小五、六年級學生實際的理解、書寫、討論及操作速度。","教師說明活動規則、學生分組及活動轉換所需的時間，皆應納入課程規劃。","避免在單節40分鐘的課程中安排過多活動。","適度保留學生討論、分享及統整學習經驗的時間。","避免學生完成許多體驗活動，卻未能理解活動背後的意義。","適度提供具體例子、選項及學習提示，協助學生思考。","教學用語應符合學生程度，避免使用過於抽象或不熟悉的詞彙。"]},
+{t:"團體氛圍與師生關係",wide:1,items:["重視師生關係及團體安全感的建立。","教師可透過日常班級經營融入正念概念，使正念不僅存在於課程活動中。","讓學生有機會表達自己的感受、想法及生活經驗。","透過實際生活經驗，讓學生逐步發現正念與自身生活的關聯。"]}];
 const CHECK=["活動數量適合單節40分鐘，沒有安排過多活動","已把說明規則、分組及活動轉換的時間算進去","保留了學生討論、分享及統整學習經驗的時間","學生能理解活動背後的意義，而不只是完成體驗","提供了具體例子、選項或學習提示","教學用語符合五、六年級學生的程度"];
 const app=document.getElementById("app");
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -260,8 +258,8 @@ return `<section class="hero band"><div class="wrap">
 </div></section>
 <section class="band"><div class="wrap">
 <h2>各單元共同教學原則</h2>
-<p class="lead">以下五項原則適用於全部${TOTAL}節課，每一份教案都依此設計。標示「待討論」的項目是目前尚未形成共識的部分。</p>
-<div class="pgrid">${P.map((p,i)=>`<article class="pr${p.wide?" wide":""}"><h3><small>原則${CN[i+1]}</small>${p.t}</h3><ul>${p.items.map(x=>`<li>${x}</li>`).join("")}${p.open?`<li class="open"><b>待討論</b>${p.open}</li>`:""}</ul></article>`).join("")}</div>
+<p class="lead">以下五項原則適用於全部${TOTAL}節課，每一份教案都依此設計。</p>
+<div class="pgrid">${P.map((p,i)=>`<article class="pr${p.wide?" wide":""}"><h3><small>原則${CN[i+1]}</small>${p.t}</h3><ul>${p.items.map(x=>`<li>${x}</li>`).join("")}</ul></article>`).join("")}</div>
 <div class="cta"><div><h3>下一步：課程架構</h3><p class="lead" style="margin-top:4px">用心智圖看五個單元的全貌，點選單元再進入各節教案。</p></div><a class="btn dark" href="#map">進入課程架構 →</a></div>
 </div></section>`}
 
